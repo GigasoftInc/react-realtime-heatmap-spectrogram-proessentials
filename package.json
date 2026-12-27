@@ -1,0 +1,26 @@
+{
+  "name": "react-realtime-heatmap-spectrogram-proessentials",
+  "version": "1.0.0",
+  "private": true,
+  "description": "React real-time heatmap in TypeScript: a live audio spectrogram with microphone, sound files and WebGPU.",
+  "type": "module",
+  "scripts": {
+    "postinstall": "proessentials-react init",
+    "start": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "license": "SEE LICENSE IN PEJS-LICENSE.md",
+  "dependencies": {
+    "proessentials-react": "^11.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^7.1.2",
+    "vite": "^6.4.6"
+  }
+}
