@@ -12,6 +12,7 @@ spectrum of the moment below it. TypeScript, drawn on WebGPU by the C++ engine o
 - [proessentials-react on npm](https://www.npmjs.com/package/proessentials-react)
 - [React candlestick chart with trading signals](https://github.com/GigasoftInc/react-candlestick-chart-trading-signals-proessentials)
 - [React 3D surface, heatmap and candlestick examples](https://github.com/GigasoftInc/proessentials-js-react-charts), four charts that share React state
+- [React 3D surface chart](https://github.com/GigasoftInc/react-3d-surface-chart-webgpu-proessentials), 1.8 million points on WebGPU, or your own picture
 - A real-time spectrogram in C#: [WPF](https://github.com/GigasoftInc/wpf-heatmap-realtime-spectrogram-computeshader-proessentials),
   [WinForms](https://github.com/GigasoftInc/winforms-heatmap-realtime-spectogram-computeshader-proessentials),
   [WinUI](https://github.com/GigasoftInc/winui-heatmap-realtime-spectrogram-computeshader-proessentials)
