@@ -10,6 +10,7 @@ spectrum of the moment below it. TypeScript, drawn on WebGPU by the C++ engine o
 
 - [React chart library](https://gigasoft.com/react-chart-library), what the library does
 - [proessentials-react on npm](https://www.npmjs.com/package/proessentials-react)
+- [28 React chart examples](https://github.com/GigasoftInc/react-chart-examples-typescript-proessentials), one file each: line, bar, pie, contour, real-time, 3D
 - [React candlestick chart with trading signals](https://github.com/GigasoftInc/react-candlestick-chart-trading-signals-proessentials)
 - [React 3D surface, heatmap and candlestick examples](https://github.com/GigasoftInc/proessentials-js-react-charts), four charts that share React state
 - [React 3D surface chart](https://github.com/GigasoftInc/react-3d-surface-chart-webgpu-proessentials), 1.8 million points on WebGPU, or your own picture
