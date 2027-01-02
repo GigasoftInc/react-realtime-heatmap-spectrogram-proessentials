@@ -98,6 +98,8 @@ function initialize(Pesgo1: PesgoChart, E: PesgoEnums, { rows, columns, frequenc
   Allow.Zooming = E.AllowZooming.HorzAndVert;
   Allow.ZoomStyle = E.ZoomStyle.Ro2Not;
   Scrollbar.MouseWheelFunction = E.MouseWheelFunction.HorizontalVerticalZoom;
+  Scrollbar.ScrollingHorzZoom = true;
+  Scrollbar.ScrollingVertZoom = true;
   Menu.PlotMethod = E.MenuControl.Hide;
   Menu.DataShadow = E.MenuControl.Hide;
   Menu.MarkDataPoints = E.MenuControl.Hide;

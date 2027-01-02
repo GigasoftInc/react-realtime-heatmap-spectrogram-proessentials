@@ -77,7 +77,7 @@ button[aria-pressed="true"], .button[data-pressed="true"] { border-color: #409cf
 .heatmap { position: relative; grid-area: heatmap; min-height: 0; }
 .heatmap > p { margin: 0; padding: 20px 12px; }
 .spectrum { grid-area: spectrum; min-height: 0; }
-.chart { height: 100%; }
+.chart { height: 100%; touch-action: pan-y; }
 .chart .pe-control canvas:focus { outline: none; }
 
 .color-scale { display: flex; grid-area: scale; gap: 6px; padding: 12px 0 46px; }
